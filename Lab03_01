@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 # group_number selects which student group to process.
 # Change this number if you want to produce a different group.
@@ -82,7 +82,7 @@ for line in lines:
 # Sort the selected students by student ID before printing.
 selected_students.sort(key=lambda x: x[1])
 
-print("\n========== GROUP", group_number, "==========")
+print("\n GROUP", group_number, "")
 print("Total number of students:", len(selected_students))
 
 # Display the selected student names and IDs.
@@ -108,6 +108,4 @@ with open(output_path, "w", encoding="utf-8") as output_file:
         output_file.write(student[0] + "," + student[1] + "\n")
 
 print("\nData successfully written to:", output_filename)
-=======
-print("Hello")
->>>>>>> 99078d66900bce1a4740f1c27f113750a9295624
+
