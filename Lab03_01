@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # group_number selects which student group to process.
 # Change this number if you want to produce a different group.
@@ -107,3 +108,6 @@ with open(output_path, "w", encoding="utf-8") as output_file:
         output_file.write(student[0] + "," + student[1] + "\n")
 
 print("\nData successfully written to:", output_filename)
+=======
+print("Hello")
+>>>>>>> 99078d66900bce1a4740f1c27f113750a9295624
